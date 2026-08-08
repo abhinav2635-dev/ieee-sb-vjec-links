@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IEEE Student Branch VJEC official links and contact details">
+<title>IEEE SB VJEC</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  :root {
+    --bg: #000000;
+    --card: #242424;
+    --border: #555555;
+    --text: #ffffff;
+    --muted: #777777;
+  }
+
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 28px 18px 45px;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .logos {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 145px;
+    margin-bottom: 18px;
+  }
+
+  .vjec-logo {
+    width: 100px;
+    height: 105px;
+    object-fit: contain;
+    object-position: left top;
+    mix-blend-mode: screen;
+  }
+
+  .ieee-logo {
+    width: 315px;
+    height: 120px;
+    object-fit: contain;
+    object-position: right top;
+    mix-blend-mode: screen;
+  }
+
+  .heading {
+    text-align: center;
+    margin-bottom: 62px;
+  }
+
+  .heading h1 {
+    font-size: clamp(34px, 7vw, 54px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+  }
+
+  .heading p {
+    color: #858585;
+    font-size: clamp(18px, 4vw, 25px);
+    line-height: 1.35;
+    margin-top: 13px;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .link-button {
+    min-height: 112px;
+    border-radius: 27px;
+    border: 4px solid var(--border);
+    background: var(--card);
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 22px;
+    font-weight: 700;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+  }
+
+  .link-button:hover,
+  .link-button:active {
+    transform: scale(.985);
+    background: #2c2c2c;
+    border-color: #777;
+  }
+
+  .icon {
+    font-size: 28px;
+  }
+
+  .contact-area {
+    margin-top: 26px;
+  }
+
+  .contact-list {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .contact-list.open {
+    display: flex;
+  }
+
+  .contact {
+    background: #171717;
+    border: 2px solid #3d3d3d;
+    border-radius: 18px;
+    padding: 17px 18px;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .contact-name {
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .contact-number {
+    color: #bcbcbc;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+
+  .call {
+    background: #ffffff;
+    color: #000000;
+    border-radius: 12px;
+    padding: 10px 13px;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  footer {
+    text-align: center;
+    color: #555;
+    font-size: 12px;
+    margin-top: 34px;
+  }
+
+  @media (max-width: 430px) {
+    body {
+      padding: 18px 13px 35px;
+    }
+
+    .logos {
+      height: 115px;
+    }
+
+    .vjec-logo {
+      width: 80px;
+      height: 85px;
+    }
+
+    .ieee-logo {
+      width: 245px;
+      height: 92px;
+    }
+
+    .heading {
+      margin-bottom: 48px;
+    }
+
+    .links {
+      gap: 20px;
+    }
+
+    .link-button {
+      min-height: 82px;
+      border-radius: 22px;
+      border-width: 3px;
+      font-size: 18px;
+    }
+
+    .icon {
+      font-size: 23px;
+    }
+  }
+</style>
+</head>
+
+<body>
+<main class="page">
+
+  <div class="logos">
+    <img class="vjec-logo" src="vjec_ieee_logo.png" alt="VJEC IEEE logo">
+    <img class="ieee-logo" src="ieee_logo.png" alt="IEEE logo">
+  </div>
+
+  <header class="heading">
+    <h1>IEEE SB VJEC</h1>
+    <p>IEEE Student Branch<br>Vimal Jyothi Engineering College</p>
+  </header>
+
+  <section class="links">
+
+    <a class="link-button"
+       href="https://www.instagram.com/ieeesbvjec?igsh=MWJtY2ZvYmZwdXJyZw=="
+       target="_blank" rel="noopener noreferrer">
+      <span class="icon">◎</span> Instagram
+    </a>
+
+    <a class="link-button"
+       href="https://chat.whatsapp.com/Fc6BT3Rj7xx4gXZOBbihHe?s=qt&p=a&ilr=0"
+       target="_blank" rel="noopener noreferrer">
+      <span class="icon">◉</span> WhatsApp
+    </a>
+
+    <a class="link-button"
+       href="https://www.linkedin.com/company/ieee-sb-vjec/"
+       target="_blank" rel="noopener noreferrer">
+      <span class="icon">in</span> LinkedIn
+    </a>
+
+    <a class="link-button"
+       href="https://youtube.com/@ieeesbvjec?si=_o6K2UBXfftR4jv5"
+       target="_blank" rel="noopener noreferrer">
+      <span class="icon">▶</span> YouTube
+    </a>
+
+    <div class="contact-area">
+      <button class="link-button" id="contactButton" type="button"
+              aria-expanded="false" aria-controls="contactList">
+        <span class="icon">☎</span> Contact Us
+      </button>
+
+      <div class="contact-list" id="contactList">
+
+        <a class="contact" href="tel:+919061136839">
+          <div>
+            <div class="contact-name">Simon Joseph</div>
+            <div class="contact-number">+91 90611 36839</div>
+          </div>
+          <span class="call">CALL</span>
+        </a>
+
+        <a class="contact" href="tel:+918590320353">
+          <div>
+            <div class="contact-name">ABHINAV R</div>
+            <div class="contact-number">+91 85903 20353</div>
+          </div>
+          <span class="call">CALL</span>
+        </a>
+
+        <a class="contact" href="tel:+919496083505">
+          <div>
+            <div class="contact-name">Aswin Asok K V</div>
+            <div class="contact-number">+91 94960 83505</div>
+          </div>
+          <span class="call">CALL</span>
+        </a>
+
+        <a class="contact" href="tel:+917306671778">
+          <div>
+            <div class="contact-name">Sanju Santy</div>
+            <div class="contact-number">+91 73066 71778</div>
+          </div>
+          <span class="call">CALL</span>
+        </a>
+
+        <a class="contact" href="tel:+918848603340">
+          <div>
+            <div class="contact-name">Elsitta Binu</div>
+            <div class="contact-number">+91 88486 03340</div>
+          </div>
+          <span class="call">CALL</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 IEEE Student Branch VJEC</footer>
+
+</main>
+
+<script>
+  const contactButton = document.getElementById("contactButton");
+  const contactList = document.getElementById("contactList");
+
+  contactButton.addEventListener("click", () => {
+    const isOpen = contactList.classList.toggle("open");
+    contactButton.setAttribute("aria-expanded", isOpen);
+  });
+</script>
+</body>
+</html>
